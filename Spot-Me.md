@@ -5,19 +5,19 @@ Le chef d'œuvre n'est pas un concours de start-up, pas une innovation, pas non 
 Le projet spot me permet de géolocaliser des évènement, des bon plans des bonnes tables pour les partager avec une communauté. L'application s'adresse au grand public qui utilisera majoritairement sont téléphone portable, cependant l'application sert utilisable avec un ordinateur de bureau. 
 
 ## Principal fonctionnalités :
-- Ajouter des spots (spoteur)
-- Modifier des spots (spoteur)
-- Supprimer des spots (spoteur propriétaire)
+- Ajouter des spots (spoter)
+- Modifier des spots (spoter)
+- Supprimer des spots (spoter propriétaire)
 - Crée un compte (visiteur)
 - S'authentifier (anonyme)
-- Modifier son mot de passe (spoteur)
+- Modifier son mot de passe (spoter)
 - accéder aux spot des autre utilisateurs (tous)
-- accéder a mes spot (spoteur)
-- ajouter des spot en favoris (spoteur)
-- retrouver ces spots favoris (spoteur)
+- accéder a mes spot (spoter)
+- ajouter des spot en favoris (spoter)
+- retrouver ces spots favoris (spoter)
 
 ## Acteur du projet : 
-- Spoteur : utilisateur authentifier et qui partage ces spots.
+- Spoter : utilisateur authentifier et qui partage ces spots.
 - Visiteur : un futur utilisateur qui n'a pas encore crée de compte.
 - Anonyme : utilisateur enregistrer qui n'est pas authentifier.
 
