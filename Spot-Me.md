@@ -45,3 +45,15 @@ Le projet spot me permet de géolocaliser des évènement, des bon plans des bon
 
 ### Model Logique des Données Relationnel (MLD-R)
 ![MLD](https://github.com/LFSchefer/spot-me/assets/115411828/04ae0435-54f1-4d97-b36c-124d1bcb094e)
+
+### Model Physique des Données (MPD)
+```sql
+CREATE TABLE t_spots(
+   spot_name VARCHAR(50),
+   spot_lat VARCHAR(50),
+   spot_lng VARCHAR(50),
+   spot_desc VARCHAR(50),
+   spot_img VARCHAR(50),
+   PRIMARY KEY(spot_name, spot_lat, spot_lng)
+);
+```
