@@ -39,3 +39,9 @@ Le projet spot me permet de géolocaliser des évènement, des bon plans des bon
 | Image | texte | 60 | NON | sdfhj-sodk-azmmod-lkk-vbdsf.png |
 | **Latitude** | Décimal | 9,6 | OUI | 40.741895 |
 | **Longitude** | Décimal | 9,6 | OUI | -73.989308 |
+
+### Model Conceptuel de Données (MCD)
+![MCD](https://github.com/LFSchefer/spot-me/assets/115411828/66a21389-3cd5-4dde-9279-7affef77c6f8)
+
+### Model Logique des Données Relationnel (MLD-R)
+![MLD](https://github.com/LFSchefer/spot-me/assets/115411828/04ae0435-54f1-4d97-b36c-124d1bcb094e)
