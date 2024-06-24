@@ -26,3 +26,16 @@ Le projet spot me permet de géolocaliser des évènement, des bon plans des bon
 - Benchmark, SWOT, MOSCOW
 - Gestion de projet
 - A partir du moment ou des fonctionnalité sont détaillées: maquettage, charte graphique (couleur, iconographique, police)
+
+## Conception et modélisation de la base de données
+
+### Dictionnaire de donné
+
+#### Entité : spot
+| Attribut | Type | Longueur / Précision | Obligatoire | Exemple |
+|---|---|---|---|---|
+| **Nom** | texte | 200 | OUI | La bowling des dunes |
+| Description | texte | 2000 | NON | Un super bowling en famille |
+| Image | texte | 60 | NON | sdfhj-sodk-azmmod-lkk-vbdsf.png |
+| **Latitude** | Décimal | 9,6 | OUI | 40.741895 |
+| **Longitude** | Décimal | 9,6 | OUI | -73.989308 |
