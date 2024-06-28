@@ -36,7 +36,7 @@ Le projet spot me permet de géolocaliser des évènement, des bon plans des bon
 |---|---|---|---|---|
 | **Nom** | texte | 200 | OUI | La bowling des dunes |
 | Description | texte | 2000 | NON | Un super bowling en famille |
-| Image | texte | 60 | NON | sdfhj-sodk-azmmod-lkk-vbdsf.png |
+| Image | texte | 41 | NON | sdfhj-sodk-azmmod-lkk-vbdsf.png |
 | **Latitude** | Décimal | 9,6 | OUI | 40.741895 |
 | **Longitude** | Décimal | 9,6 | OUI | -73.989308 |
 
