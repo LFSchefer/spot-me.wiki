@@ -82,10 +82,10 @@ DROP TABLE IF EXISTS t_categories;
 
 
 CREATE TABLE t_categories (
-  id_category int GENERATED ALWAYS AS IDENTITY,
-  category_name VARCHAR(100),
-  CONSTRAINT t_category_pkey PRIMARY KEY (id_category),
-  CONSTRAINT t_category_ukey UNIQUE (category_name)
+	id_category int GENERATED ALWAYS AS IDENTITY,
+	category_name VARCHAR(100),
+	CONSTRAINT t_category_pkey PRIMARY KEY (id_category),
+	CONSTRAINT t_category_ukey UNIQUE (category_name)
 );
 
 CREATE TABLE t_spots(
@@ -100,6 +100,8 @@ CREATE TABLE t_spots(
 	CONSTRAINT t_spot_ukey UNIQUE (spot_name, spot_lat, spot_lng),
 	CONSTRAINT t_spots_category_fkey FOREIGN KEY (category_id) REFERENCES t_categories(id_category)
 );
+
+
 ```
 
 ### Scrpit DML d'initialisation des données
