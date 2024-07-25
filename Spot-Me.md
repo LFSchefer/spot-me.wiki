@@ -40,6 +40,11 @@ Le projet spot me permet de géolocaliser des évènement, des bon plans des bon
 | **Latitude** | Décimal | 9,6 | OUI | 40.741895 |
 | **Longitude** | Décimal | 9,6 | OUI | -73.989308 |
 
+#### Entité : catégorie
+| Attribut | Type | Longueur / Précision | Obligatoire | Exemple |
+|---|---|---|---|---|
+| **Nom** | texte | 100 | OUI | Restaurant, Cinéma, Bar |
+
 ### Model Conceptuel de Données (MCD)
 ![MCD](https://github.com/LFSchefer/spot-me/assets/115411828/66a21389-3cd5-4dde-9279-7affef77c6f8)
 
