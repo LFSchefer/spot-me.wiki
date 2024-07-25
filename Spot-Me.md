@@ -46,21 +46,30 @@ Le projet spot me permet de géolocaliser des évènement, des bon plans des bon
 | **Nom** | texte | 100 | OUI | Restaurant, Cinéma, Bar |
 
 ### Model Conceptuel de Données (MCD)
-![MCD](https://github.com/LFSchefer/spot-me/assets/115411828/66a21389-3cd5-4dde-9279-7affef77c6f8)
+![Capture d’écran 2024-07-25 142121](https://github.com/user-attachments/assets/c74892bc-d302-4519-8cb9-eadadd41456d)
 
 ### Model Logique des Données Relationnel (MLD-R)
-![MLD](https://github.com/LFSchefer/spot-me/assets/115411828/04ae0435-54f1-4d97-b36c-124d1bcb094e)
+![Capture d’écran 2024-07-25 142325](https://github.com/user-attachments/assets/8d1da23e-b88c-4b08-8df6-25fb8f7bef88)
+
 
 ### Model Physique des Données (MPD)
 ```sql
+CREATE TABLE t_categories (
+  category_name VARCHAR(100),
+  CONSTRAINT t_category_pkey PRIMARY KEY (category_name)
+);
+
 CREATE TABLE t_spots(
    spot_name VARCHAR(200),
    spot_lat DECIMAL(9,6),
    spot_lng DECIMAL(9,6),
    spot_desc VARCHAR(2000),
    spot_img VARCHAR(41),
+   category_name VARCHAR(100)
    CONSTRAINT t_spot_pkey PRIMARY KEY(spot_name, spot_lat, spot_lng)
+   CONSTRAINT t_spots_categories_fkey FOREIGN KEY (category_name) REFERENCES t_categories(category_name)
 );
+
 ```
 
 ## Implementation de la base de donnée.
