@@ -78,6 +78,15 @@ CREATE TABLE t_spots(
 
 ```sql
 DROP TABLE IF EXISTS t_spots;
+DROP TABLE IF EXISTS t_categories;
+
+
+CREATE TABLE t_categories (
+  id_category int GENERATED ALWAYS AS IDENTITY,
+  category_name VARCHAR(100),
+  CONSTRAINT t_category_pkey PRIMARY KEY (id_category),
+  CONSTRAINT t_category_ukey UNIQUE (category_name)
+);
 
 CREATE TABLE t_spots(
 	id_spot int GENERATED ALWAYS AS IDENTITY,
@@ -86,8 +95,10 @@ CREATE TABLE t_spots(
 	spot_lng DECIMAL(9,6),
 	spot_desc VARCHAR(2000),
 	spot_img VARCHAR(41),
+	category_id int,
 	CONSTRAINT t_spot_pkey PRIMARY KEY (id_spot),
-	CONSTRAINT t_spot_ukey UNIQUE (spot_name, spot_lat, spot_lng)
+	CONSTRAINT t_spot_ukey UNIQUE (spot_name, spot_lat, spot_lng),
+	CONSTRAINT t_spots_category_fkey FOREIGN KEY (category_id) REFERENCES t_categories(id_category)
 );
 ```
 
